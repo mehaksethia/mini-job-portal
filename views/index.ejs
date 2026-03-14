@@ -1,0 +1,28 @@
+<%- include('partials/header') %>
+
+<div class="hero">
+<h1>Find Your Dream Job</h1>
+<p>Explore the latest opportunities in tech</p>
+</div>
+
+<div class="jobs">
+
+<% jobs.forEach(job => { %>
+
+<div class="card">
+
+<h2><%= job.title %></h2>
+
+<p class="company">🏢 <%= job.company %></p>
+
+<p class="location">📍 <%= job.location %></p>
+
+<a class="btn" href="/job/<%= job.id %>">View Job</a>
+
+</div>
+
+<% }) %>
+
+</div>
+
+<%- include('partials/footer') %>
